@@ -1,4 +1,6 @@
-* support to decimal
-* support to uuid
-* support to blob
-* rowCount() (write queries)
+* support to decimal - Done
+* support to uuid 
+* support to blob - Done
+* rowCount() (write queries) - not applicable
+* null values
+
