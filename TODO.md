@@ -3,4 +3,5 @@
 * support to blob - Done
 * rowCount() (write queries) - not applicable
 * null values
+* map colmuns
 
