@@ -65,17 +65,17 @@ These options can be passed in the fourth argument for PDO constructor
     <tr>
         <td>PDO::CASSANDRA_ATTR_CONN_TIMEOUT</td>
         <td>integer</td>
-        <td>Connection timeout</td>
+        <td>Connection timeout in ms</td>
     </tr>
     <tr>
         <td>PDO::CASSANDRA_ATTR_RECV_TIMEOUT</td>
         <td>integer</td>
-        <td>Receive timeout</td>
+        <td>Receive timeout in ms</td>
     </tr>
     <tr>
         <td>PDO::CASSANDRA_ATTR_SEND_TIMEOUT</td>
         <td>integer</td>
-        <td>Send timeout</td>
+        <td>Send timeout in ms</td>
     </tr>
     <tr>
         <td>PDO::CASSANDRA_ATTR_COMPRESSION</td>
