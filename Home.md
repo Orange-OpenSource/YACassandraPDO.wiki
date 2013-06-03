@@ -8,9 +8,9 @@ PHP has no core support for multiprecision numbers. To avoid to add dependencies
 | Value        | Type        | Explanation |
 |--------------|-------------|-------------|
 | scale_factor | int | 10 power - scalefactor |
-| unscaled_val | int,long | Most significant part (0, 1 time)|
-| unscaled_val | long (n times)| |
-| unscaled_val | int,long |Least significant part|
+| unscaled_val | int,long | Least significant part (1 time)|
+| unscaled_val | long (0..n times)| |
+| unscaled_val | int,long | (0,1 time) Most significant part|
 
 E.G 4242.21 would be represented as follow:
 
@@ -24,5 +24,8 @@ E.G 4242.21 would be represented as follow:
 | Value   | Type         | Explanation |
 |---------|--------------|-------------|
 |18| int | scale factor|
-|| long | unscaled_val|
-|||
+|8234495237290528275 | long | unscaled_val|
+|6084187275451764| int| unscaled_val Most significant type| 
+
+The value can be calculated like this:
+ 8234495237290528275 + 6084187275451764 * 2 power 64
