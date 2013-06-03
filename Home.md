@@ -112,6 +112,29 @@ Transactions are not supported and calling PDO::beginTransaction will result in 
 
 ### Binding
 
+Parameters can be bound using the PDO::bindValue method which has the following signature:
+
+    $stmt->bindValue (':placeholder', value, target_type = PDO::PARAM_STR);
+
+Binding examples:
+
+    $stmt->bindValue (':my_int', "4242", PDO::PARAM_INT);
+    $stmt->bindValue (':my_int', 2121, PDO::PARAM_INT);
+
+Some special types can not be bound due to PHP PDO limitations.
+
+For the types that are currently unbindable, you must create the corresponding string by hand.
+ 
+This chart resumes the current situation:
+
+|Type| Bindable?| Associated type|
+|------|---------|--------|
+|Integer, Long| YES | PDO::PARAM_INT|
+|text| YES| PDO::PARAM_STR| 
+|blob| YES| PDO::PARAM_STR|
+|ascii| YES| PDO::PARAM_STR|
+
+ 
 # Special types representation
 ## Decimal type
 Cassandra decimal type is implemented using variable precision.
