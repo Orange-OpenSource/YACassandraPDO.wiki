@@ -20,8 +20,12 @@ These options can be passed in the fourth argument for PDO constructor
 
 <table>
     <tr>
+        <td>PDO_ATTR_PERSISTENT</td>
+        <td>False/True. Keep a connection alive between requests</td>
+    </tr>
+    <tr>
         <td>PDO_ATTR_TIMEOUT</td>
-        <td>Connection timeout value</td>
+        <td>Connection timeout value in ms</td>
     </tr>
     <tr>
         <td>PDO::CASSANDRA_ATTR_THRIFT_DEBUG</td>
