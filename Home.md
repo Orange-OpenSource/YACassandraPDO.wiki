@@ -4,14 +4,18 @@ Cassandra decimal type is implemented using variable precision.
 This means that according to the actual size of the unscaled value (uv), the uv can be stored on an integer or a n bytes number.
 
 PHP has no core support for multiprecision numbers. To avoid to add dependencies on external libraries such as GMP, the values are returned as an array representing the uv as is:
-|Value| explanation|
-|--------------|-----|
-| scale_factor | int |
-| unscaled_val | int,long Most significant part (0, 1 time)|
-| unscaled_val | long (n times)|
-| unscaled_val | int,long Least significant part|
 
-E.G 4242.21 would be represented as is:
-|2| int scale factor|
-|424221| long unscaled_val|
+| Value        | Type        | Explanation |
+|--------------|-------------|-------------|
+| scale_factor | int | 10 power - scalefactor |
+| unscaled_val | int,long | Most significant part (0, 1 time)|
+| unscaled_val | long (n times)| |
+| unscaled_val | int,long |Least significant part|
+
+E.G 4242.21 would be represented as follow:
+
+| Value   | Type         | Explanation |
+|---------|--------------|-------------|
+|2| int | scale factor|
+|424221| long | unscaled_val|
 
