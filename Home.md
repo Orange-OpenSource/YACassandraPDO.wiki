@@ -1,5 +1,19 @@
 # Usage
 ## Connection
+
+The DSN format matches the following syntax:
+
+    "cassandra:[host=ip_address;port=port_number],+"
+
+Sample connections syntaxes:
+
+    "cassandra:host=10.0.0.1;port=9160,host=10.0.0.2;port=9162;cqlversion=3.0.0"
+    "cassandra:host=localhost;port=9160"
+
+The connection respects the PDO construction:
+
+    $db = new PDO("cassandra:host=localhost;port=9160", $username, $password);
+
 ## Statement Execution
 ## Binding
 
