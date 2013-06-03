@@ -14,6 +14,66 @@ The connection respects the PDO construction:
 
     $db_handle = new PDO("cassandra:host=localhost;port=9160", $username, $password);
 
+## Driver specific attributes for PDO::setAttribute
+
+<table>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_NUM_RETRIES</td>
+        <td>integer</td>
+        <td>The amount of connection retries</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_RETRY_INTERVAL</td>
+        <td>integer</td>
+        <td>Sets how many times to keep retrying a host before marking it as down.</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_MAX_CONSECUTIVE_FAILURES</td>
+        <td>integer</td>
+        <td>Sets how many times to keep retrying a host before marking it as down.</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_LINGER</td>
+        <td>integer</td>
+        <td>How long does the socket linger after it's being closed</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_NO_DELAY</td>
+        <td>boolean</td>
+        <td>Whether to enable/disable Nagle algorithm</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_CONN_TIMEOUT</td>
+        <td>integer</td>
+        <td>Connection timeout</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_RECV_TIMEOUT</td>
+        <td>integer</td>
+        <td>Receive timeout</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_SEND_TIMEOUT</td>
+        <td>integer</td>
+        <td>Send timeout</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_COMPRESSION</td>
+        <td>boolean</td>
+        <td>Whether to enable/disable compression</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_THRIFT_DEBUG</td>
+        <td>boolean</td>
+        <td>Converts thrift debug output into PHP warnings</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_PRESERVE_VALUES</td>
+        <td>boolean</td>
+        <td>Preserves values as they come from Cassandra</td>
+    </tr>
+</table>
+
 ## Request Execution
 ### Direct execution
 
