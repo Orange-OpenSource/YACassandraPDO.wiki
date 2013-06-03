@@ -14,6 +14,26 @@ The connection respects the PDO construction:
 
     $db_handle = new PDO("cassandra:host=localhost;port=9160", $username, $password);
 
+### The constructor honours the following options
+
+These options can be passed in the fourth argument for PDO constructor
+
+<table>
+    <tr>
+        <td>PDO_ATTR_TIMEOUT</td>
+        <td>Connection timeout value</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_THRIFT_DEBUG</td>
+        <td>Converts thrift debug output into PHP warnings</td>
+    </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_PRESERVE_VALUES</td>
+        <td>boolean</td>
+        <td>Preserves values as they come from Cassandra</td>
+    </tr>
+</table>
+
 ## Driver specific attributes for PDO::setAttribute
 
 <table>
@@ -73,6 +93,10 @@ The connection respects the PDO construction:
         <td>Preserves values as they come from Cassandra</td>
     </tr>
 </table>
+
+# Transactions
+
+Transactions are not supported and calling PDO::beginTransaction will result in an exception.
 
 ## Request Execution
 ### Direct execution
