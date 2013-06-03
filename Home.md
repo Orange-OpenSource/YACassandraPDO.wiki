@@ -133,6 +133,14 @@ This chart resumes the current situation:
 |text| YES| PDO::PARAM_STR| 
 |blob| YES| PDO::PARAM_STR|
 |ascii| YES| PDO::PARAM_STR|
+|varchar| YES | PDO::PARAM_STR|
+|uuid| YES | PDO::PARAM_INT|
+|int| YES | PDO::PARAM_INT|
+|bigint| YES | PDO::PARAM_INT|
+|float| YES | PDO::PARAM_INT|
+|double| YES | PDO::PARAM_INT|
+|decimal| YES | PDO::PARAM_INT|
+|collections | NO | PDO::PARAM_INT|
 
  
 # Special types representation
