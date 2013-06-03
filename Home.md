@@ -19,3 +19,10 @@ E.G 4242.21 would be represented as follow:
 |2| int | scale factor|
 |424221| long | unscaled_val|
 
+112233445566778899.112233445566778899 would be represented as follow:
+
+| Value   | Type         | Explanation |
+|---------|--------------|-------------|
+|18| int | scale factor|
+|| long | unscaled_val|
+|||
