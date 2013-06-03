@@ -14,8 +14,19 @@ The connection respects the PDO construction:
 
     $db_handle = new PDO("cassandra:host=localhost;port=9160", $username, $password);
 
-## Statement Execution
-## Binding
+## Request Execution
+### Direct execution
+
+    $db_handle->exec ("UPDATE mytable SET my_int=42 WHERE my_key='awesome');
+
+### Prepared statements
+
+    $stmt = $db_handle->prepare ("SELECT my_int FROM my_table WHERE my_key=:key;");
+    $stmt->bindValue(':my_key, 'awesome');
+    $stmt->execute(':my_key, 'awesome');
+    print_r($stmt->fetch(PDO::FETCH_ASSOC));
+
+### Binding
 
 # Special types representation
 ## Decimal type
