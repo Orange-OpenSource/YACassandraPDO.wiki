@@ -129,7 +129,6 @@ This chart resumes the current situation:
 
 |Type| Bindable?| Associated type|
 |------|---------|--------|
-|Integer, Long| YES | PDO::PARAM_INT|
 |text| YES| PDO::PARAM_STR| 
 |blob| YES| PDO::PARAM_STR|
 |ascii| YES| PDO::PARAM_STR|
