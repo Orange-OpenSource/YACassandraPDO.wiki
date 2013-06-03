@@ -101,13 +101,13 @@ Transactions are not supported and calling PDO::beginTransaction will result in 
 ## Request Execution
 ### Direct execution
 
-    $db_handle->exec ("UPDATE mytable SET my_int=42 WHERE my_key='awesome');
+    $db_handle->exec("UPDATE mytable SET my_int=42 WHERE my_key='awesome');
 
 ### Prepared statements
 
-    $stmt = $db_handle->prepare ("SELECT my_int FROM my_table WHERE my_key=:key;");
+    $stmt = $db_handle->prepare("SELECT my_int FROM my_table WHERE my_key=:key;");
     $stmt->bindValue(':my_key, 'awesome');
-    $stmt->execute(':my_key, 'awesome');
+    $stmt->execute();
     print_r($stmt->fetch(PDO::FETCH_ASSOC));
 
 ### Binding
