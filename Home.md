@@ -1,3 +1,8 @@
+# Usage
+## Connection
+## Statement Execution
+## Binding
+
 # Special types representation
 ## Decimal type
 Cassandra decimal type is implemented using variable precision.
