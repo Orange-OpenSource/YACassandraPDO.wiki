@@ -9,7 +9,7 @@ PHP has no core support for multiprecision numbers. To avoid to add dependencies
 |--------------|-------------|-------------|
 | scale_factor | int | 10 power - scalefactor |
 | unscaled_val | int,long | Least significant part (1 time)|
-| unscaled_val | long (0..n times)| |
+| unscaled_val | long | (0..n times) |
 | unscaled_val | int,long | (0,1 time) Most significant part|
 
 E.G 4242.21 would be represented as follow:
