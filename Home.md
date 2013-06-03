@@ -12,7 +12,7 @@ Sample connections syntaxes:
 
 The connection respects the PDO construction:
 
-    $db = new PDO("cassandra:host=localhost;port=9160", $username, $password);
+    $db_handle = new PDO("cassandra:host=localhost;port=9160", $username, $password);
 
 ## Statement Execution
 ## Binding
