@@ -140,7 +140,7 @@ This chart resumes the current situation:
 |float| YES | PDO::PARAM_INT|
 |double| YES | PDO::PARAM_INT|
 |decimal| YES | PDO::PARAM_INT|
-|collections | NO | PDO::PARAM_INT|
+|collections | NO | PDO::PARAM_STMT|
 
  
 # Special types representation
