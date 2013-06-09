@@ -20,12 +20,12 @@ These options can be passed in the fourth argument for PDO constructor
 
 <table>
     <tr>
-        <td>PDO_ATTR_PERSISTENT</td>
+        <td>PDO::ATTR_PERSISTENT</td>
         <td>False/True</td>
         <td>Keep a connection alive between requests</td>
     </tr>
     <tr>
-        <td>PDO_ATTR_TIMEOUT</td>
+        <td>PDO::ATTR_TIMEOUT</td>
         <td>integer</td>
         <td>Connection timeout value in ms</td>
     </tr>
