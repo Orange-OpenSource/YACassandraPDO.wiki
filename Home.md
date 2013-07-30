@@ -27,7 +27,7 @@ These options can be passed in the fourth argument for PDO constructor
     <tr>
         <td>PDO::ATTR_TIMEOUT</td>
         <td>integer</td>
-        <td>Connection timeout value in ms</td>
+        <td>Connection timeout value in seconds</td>
     </tr>
     <tr>
         <td>PDO::CASSANDRA_ATTR_THRIFT_DEBUG</td>
