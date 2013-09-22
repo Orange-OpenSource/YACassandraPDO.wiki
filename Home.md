@@ -113,7 +113,7 @@ Transactions are not supported and calling PDO::beginTransaction will result in 
 ### Prepared statements
 
     $stmt = $db_handle->prepare("SELECT my_int FROM my_table WHERE my_key=:key;");
-    $stmt->bindValue(':my_key, 'awesome');
+    $stmt->bindValue(':my_key', 'awesome');
     $stmt->execute();
     print_r($stmt->fetch(PDO::FETCH_ASSOC));
 
