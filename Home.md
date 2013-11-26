@@ -128,24 +128,22 @@ Binding examples:
     $stmt->bindValue (':my_int', "4242", PDO::PARAM_INT);
     $stmt->bindValue (':my_int', 2121, PDO::PARAM_INT);
 
-Some special types can not be bound due to PHP PDO limitations.
-
-For the types that are currently unbindable, you must create the corresponding string by hand.
+Collections are currently not bindable. However you can still use them by binding constructing the corresponding string by hand.
  
 This chart resumes the current situation:
 
 |Type| Bindable?| Associated type|
 |------|---------|--------|
-|text| YES| PDO::PARAM_STR| 
-|blob| YES| PDO::PARAM_STR|
-|ascii| YES| PDO::PARAM_STR|
-|varchar| YES | PDO::PARAM_STR|
-|uuid| YES | PDO::PARAM_INT|
-|int| YES | PDO::PARAM_INT|
-|bigint| YES | PDO::PARAM_INT|
-|float| YES | PDO::PARAM_INT|
-|double| YES | PDO::PARAM_INT|
-|decimal| YES | PDO::PARAM_INT|
+|text| YES| PDO::PARAM_STR OR PDO::CASSANDRA_STR| 
+|blob| YES| PDO::PARAM_BLOB|
+|ascii| YES| PDO::PARAM_STR OR PDO::CASSANDRA_STR|
+|varchar| YES | PDO::PARAM_STR OR PDO::CASSANDRA_STR|
+|uuid| YES | PDO::PARAM_UUID|
+|int| YES | PDO::PARAM_INT OR PDO::CASSANDRA_INT|
+|bigint| YES | PDO::PARAM_INT OR PDO::CASSANDRA_INT|
+|float| YES | PDO::CASSANDRA_FLOAT|
+|double| YES | PDO::PARAM_CASSANDRA_FLOAT|
+|decimal| YES | PDO::PARAM_DECIMAL|
 |collections | NO | PDO::PARAM_STMT|
 
  
