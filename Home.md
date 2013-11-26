@@ -138,12 +138,12 @@ This chart resumes the current situation:
 |blob| YES| PDO::PARAM_BLOB|
 |ascii| YES| PDO::PARAM_STR OR PDO::CASSANDRA_STR|
 |varchar| YES | PDO::PARAM_STR OR PDO::CASSANDRA_STR|
-|uuid| YES | PDO::PARAM_UUID|
+|uuid| YES | PDO::CASSANDRA_UUID|
 |int| YES | PDO::PARAM_INT OR PDO::CASSANDRA_INT|
 |bigint| YES | PDO::PARAM_INT OR PDO::CASSANDRA_INT|
 |float| YES | PDO::CASSANDRA_FLOAT|
-|double| YES | PDO::PARAM_CASSANDRA_FLOAT|
-|decimal| YES | PDO::PARAM_DECIMAL|
+|double| YES | PDO::CASSANDRA_FLOAT|
+|decimal| YES | PDO::CASSANDRA_DECIMAL|
 |collections | NO | PDO::PARAM_STMT|
 
  
