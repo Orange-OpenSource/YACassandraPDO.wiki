@@ -127,6 +127,7 @@ Binding examples:
 
     $stmt->bindValue (':my_int', "4242", PDO::PARAM_INT);
     $stmt->bindValue (':my_int', 2121, PDO::PARAM_INT);
+    $stmt->bindValue (':my_map', "{'key':value}", PDO::CASSANDRA_MAP);
 
 Collections are currently not bindable. However you can still use them by binding constructing the corresponding string by hand.
  
@@ -145,6 +146,7 @@ This chart resumes the current situation:
 |double| YES | PDO::CASSANDRA_FLOAT|
 |decimal| YES | PDO::CASSANDRA_DECIMAL|
 |collections | NO | PDO::PARAM_STMT|
+|map| YES | PDO::CASSANDRA_MAP|
 
  
 # Special types representation
