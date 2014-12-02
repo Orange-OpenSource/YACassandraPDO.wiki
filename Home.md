@@ -3,7 +3,7 @@
 
 The DSN format matches the following syntax:
 
-    "cassandra:[host=ip_address;port=port_number],+"
+    "cassandra:[host=ip_address;port=port_number;dbname=keyspace_name;cqlversion=version],+"
 
 Sample connections syntaxes:
 
@@ -147,6 +147,8 @@ This chart resumes the current situation:
 |decimal| YES | PDO::CASSANDRA_DECIMAL|
 |collections | NO | PDO::PARAM_STMT|
 |map| YES | PDO::CASSANDRA_MAP|
+|set| YES | PDO::CASSANDRA_SET|
+|list| YES | PDO::CASSANDRA_LIST|
 
  
 # Special types representation
