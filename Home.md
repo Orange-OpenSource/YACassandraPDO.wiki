@@ -39,6 +39,13 @@ These options can be passed in the fourth argument for PDO constructor
         <td>boolean</td>
         <td>Preserves values as they come from Cassandra</td>
     </tr>
+    <tr>
+        <td>PDO::CASSANDRA_ATTR_CONSISTENCYLEVEL</td>
+        <td>PDO::CASSANDRA_CONSISTENCYLEVEL_ONE
+PDO::CASSANDRA_CONSISTENCYLEVEL_LOCAL_QUORUM
+PDO::CASSANDRA_CONSISTENCYLEVEL_QUORUM</td>
+        <td>&nbsp;</td>
+    </tr>
 </table>
 
 ## Driver specific attributes for PDO::setAttribute
